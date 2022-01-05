@@ -2,4 +2,4 @@ Bienvenido a la wiki de KernelOS, aquí hay algunas guías y preguntas frecuente
 
 Contenido:
 
-# Contenido
+
