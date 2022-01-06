@@ -8,3 +8,4 @@ Contenido:
    - [1.4 ¿Cómo verifico si mi almacenamiento es GPT?](https://github.com/Velytics/KernelOS/wiki/1.-FAQ#14-c%C3%B3mo-verifico-si-mi-almacenamiento-es-gpt)
    - [1.5 ¿Cómo convierto mi disco a GPT?](https://github.com/Velytics/KernelOS/wiki/1.-FAQ#15-c%C3%B3mo-convierto-mi-disco-a-gpt)
    - [1.6 ¿Cuanto espacio necesito para mi partición?](https://github.com/Velytics/KernelOS/wiki/1.-FAQ#16-cuanto-espacio-necesito-para-mi-partici%C3%B3n)
+* [2.Instalación](https://github.com/Velytics/KernelOS/wiki/2.-Instalaci%C3%B3n)
