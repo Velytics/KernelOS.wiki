@@ -2,4 +2,4 @@ Bienvenido a la wiki de KernelOS, aquí hay algunas guías y preguntas frecuente
 
 Contenido:
 * [1.FAQ](https://github.com/Velytics/KernelOS/wiki/1.-FAQ)
-   - xd
+   - [1.1 ¿Qué es el Proyecto KernelOS?](https://github.com/Velytics/KernelOS/wiki/1.-FAQ#11-qu%C3%A9-es-el-proyecto-kernelos)
