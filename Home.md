@@ -12,6 +12,7 @@ Contenido:
    - [2.1 Configurar la BIOS](https://github.com/Velytics/KernelOS/wiki/2.-Pre-Instalaci%C3%B3n#configurar-la-bios)
    - [2.2 Grub: Como cambiar configuraciones ocultas de la BIOS](https://github.com/Velytics/KernelOS/wiki/2.-Pre-Instalaci%C3%B3n#grub-c%C3%B3mo-cambiar-las-configuraciones-ocultas-de-la-bios)
    - [2.3 Latencia](https://github.com/Velytics/KernelOS/wiki/2.-Pre-Instalaci%C3%B3n#latencia)
+   - [2.4 Reduce la Interferencia](https://github.com/Velytics/KernelOS/wiki/2.-Pre-Instalaci%C3%B3n#reduce-la-interferencia)
 * [3. Instalación](https://github.com/Velytics/KernelOS/wiki/3.-Instalaci%C3%B3n)
    - [3.1 Guía de instalación simple (con USB)](https://github.com/Velytics/KernelOS/wiki/3.-Instalaci%C3%B3n#31-gu%C3%ADa-de-instalaci%C3%B3n-simple-con-usb)
    - [3.2 Guía de instalación simple (sin USB)](https://github.com/Velytics/KernelOS/wiki/3.-Instalaci%C3%B3n#32-gu%C3%ADa-de-instalaci%C3%B3n-simple-sin-usb)
