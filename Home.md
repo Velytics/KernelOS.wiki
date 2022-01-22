@@ -13,4 +13,4 @@ Contenido:
    - [2.2 Guía de instalación simple (sin USB)](https://github.com/Velytics/KernelOS/wiki/2.-Instalaci%C3%B3n#32-gu%C3%ADa-de-instalaci%C3%B3n-simple-sin-usb)
 * [3. Post Instalación](https://github.com/Velytics/KernelOS/wiki/3.-Post-Instalaci%C3%B3n)
 * [4. Software](https://github.com/Velytics/KernelOS/wiki/4.-Software)
-* [5. Troubleshooting](https://github.com/Velytics/KernelOS/wiki/5.-Troubleshooting)
+* [5. Troubleshooting](https://github.com/Velytics/KernelOS/wiki/5.-Troubleshhoting)
