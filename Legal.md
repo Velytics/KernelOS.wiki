@@ -1,1 +1,1 @@
-a
+Al descargar cualquiera de estas imágenes, aceptas los Términos de Servicio de Microsoft con respecto a (5.) Software autorizado y activación. NINGUNA de las Imágenes ha sido preactivada usando una Clave Genérica. Debes usar una clave genuina. Al utilizar cualquiera de estas imágenes, aceptas que has obtenido una clave de producto genuina o que puede activarlo mediante otro método autorizado.
