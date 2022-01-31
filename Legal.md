@@ -1,5 +1,3 @@
 KernelOS es una ISO gratuita creada por @KernelPan1c5750 destinada a juegos de baja latencia y la compatibilidad. Se desarrolla solo con fines educativos, que enfatiza un esfuerzo para realizar ingeniería inversa y deshabilitar componentes del sistema operativo Microsoft Windows 10. El objetivo es mejorar el rendimiento de Windows deshabilitando los componentes incluidos en él.
 
 Esta ISO se ofrece de forma gratuita, y solamente debe ser descargada de la fuente oficial. Por favor, denuncia el abuso. La distribución comercial está estrictamente prohibida por la ley.
-
-Al descargar cualquiera de estas imágenes, aceptas los [Términos de Servicio de Microsoft](https://www.microsoft.com/en-us/Useterms/Retail/Windows/10/Useterms_Retail_Windows_10_English.htm) con respecto a (5.) Software autorizado y activación. NINGUNA de las Imágenes ha sido preactivada usando una Clave Genérica. Debes usar una clave genuina. Al utilizar cualquiera de estas imágenes, aceptas que has obtenido una clave de producto genuina o que puede activarlo mediante otro método autorizado.
