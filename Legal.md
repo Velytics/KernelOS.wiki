@@ -1,5 +1,5 @@
 Este proyecto no está afiliado ni respaldado por Microsoft Corporation, y solo se ofrece bajo los términos de Uso Justo, según lo codificado por el Título 17 del Código de los Estados Unidos, Â§ 107:
-> Mediante el uso de esta ISO, usted certifica que acepta los Términos de licencia del Software de Microsoft, y lo utilizará
+> Mediante el uso de esta ISO, usted certifica que acepta los Términos de licencia del Software de Microsoft ( https://www.microsoft.com/en-us/Useterms/Retail/Windows/10/UseTerms_Retail_Windows_10_English.htm) , y lo utilizará
 para fines personales a corto plazo, sin fines de lucro, de investigación, educativos, y solo para uso transformador.
 
 
